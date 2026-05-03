@@ -1,0 +1,132 @@
+{
+  "trips": [
+    {
+      "destination": "Egypt",
+      "details": {
+        "date": "12.7.2026",
+        "info": {
+          "price": 900,
+          "level": "beginner"
+        }
+      }
+    },
+    {
+      "destination": "Maldives",
+      "details": {
+        "date": "20.8.2026",
+        "info": {
+          "price": 1500,
+          "level": "advanced"
+        }
+      }
+    },
+    {
+      "destination": "Croatia",
+      "details": {
+        "date": "5.6.2026",
+        "info": {
+          "price": 500,
+          "level": "beginner"
+        }
+      }
+    }
+  ],
+
+  "rental": [
+    {
+      "category": "ABC vystroj",
+      "items": [
+        {
+          "name": "Set maska + plutvy + snorchl",
+          "day": 5,
+          "weekend": 10,
+          "week": 15,
+          "deposit": 100
+        }
+      ]
+    },
+    {
+      "category": "Technika",
+      "items": [
+        {
+          "name": "Regulator SET",
+          "day": 13,
+          "weekend": 19,
+          "week": 39,
+          "deposit": 400
+        },
+        {
+          "name": "Potapacsky pocitac",
+          "day": 8,
+          "weekend": 15,
+          "week": 29,
+          "deposit": 200
+        },
+        {
+          "name": "BCD jacket",
+          "day": 8,
+          "weekend": 15,
+          "week": 29,
+          "deposit": 300
+        }
+      ]
+    },
+    {
+      "category": "Neopreny a doplnky",
+      "items": [
+        {
+          "name": "Neopren (3-5mm)",
+          "day": 8,
+          "weekend": 15,
+          "week": 29,
+          "deposit": 200
+        },
+        {
+          "name": "Neoprenove boty",
+          "day": 3,
+          "weekend": 8,
+          "week": 14,
+          "deposit": 30
+        },
+        {
+          "name": "Neoprenove rukavice",
+          "day": 3,
+          "weekend": 8,
+          "week": 14,
+          "deposit": 25
+        }
+      ]
+    },
+    {
+      "category": "Flase a zataz",
+      "items": [
+        {
+          "name": "Flasa 10/12/15l",
+          "day": 3,
+          "weekend": 5,
+          "week": 9,
+          "deposit": 300
+        },
+        {
+          "name": "Opasok s olovom",
+          "day": 3,
+          "weekend": 3,
+          "week": 6,
+          "deposit": 30
+        }
+      ]
+    },
+    {
+      "category": "Komplet set",
+      "items": [
+        {
+          "name": "Zakladny set (regulator, BCD, neopren)",
+          "day": 30,
+          "weekend": 50,
+          "week": 99,
+          "deposit": 900
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Zájazdy - NEMO</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logo.png" alt="NEMO logo">
+            </a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Domov</a></li>
+            <li><a href="courses.html">Kurzy</a></li>
+            <li><a href="trips.html" class="active">Zájazdy</a></li>
+            <li><a href="gallery.html">Galéria</a></li>
+            <li><a href="about.html">Výbava</a></li>
+            <li><a href="service.html">Požičovňa</a></li>
+            <li><a href="contact.html">Kontakt</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<!-- NADPIS -->
+<section class="gallery">
+    <h2>Zájazdy</h2>
+    <p>Vyber si potápačský zájazd a objav krásy podmorského sveta</p>
+</section>
+
+<!-- KARTY ZÁJAZDOV -->
+<section class="services trips-section">
+
+    <div class="card">
+        <img src="images/trip1.jpg" class="icon">
+        <h3>Egypt</h3>
+        <p>Červené more, koraly a vraky lodí</p>
+        <p><strong>od 900€</strong></p>
+    </div>
+
+    <div class="card">
+        <img src="images/trip2.jpg" class="icon">
+        <h3>Maledivy</h3>
+        <p>Exotika, žraloky a krištáľová voda</p>
+        <p><strong>od 1500€</strong></p>
+    </div>
+
+    <div class="card">
+        <img src="images/trip3.jpg" class="icon">
+        <h3>Chorvátsko</h3>
+        <p>Ideálne pre začiatočníkov aj rodiny</p>
+        <p><strong>od 500€</strong></p>
+    </div>
+
+</section>
+
+<!-- TABUĽKA (AJAX) -->
+<section class="trips-table-section">
+    <h2>Detail zájazdov</h2>
+    <div class="table-wrapper">
+        <table id="tripTable">
+            <tr>
+                <th>Destinácia</th>
+                <th>Dátum</th>
+                <th>Cena (€)</th>
+                <th>Úroveň</th>
+            </tr>
+        </table>
+    </div>
+</section>
+
+<script src="js/ajax.js"></script>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 NEMO</p>
+    <p>info@nemo.sk | +421 000 000 000</p>
+</footer>
+
+</body>
+</html>

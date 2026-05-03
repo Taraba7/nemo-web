@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontakt - NEMO</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logo.png" alt="NEMO logo">
+            </a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Domov</a></li>
+            <li><a href="courses.html">Kurzy</a></li>
+            <li><a href="trips.html">Zájazdy</a></li>
+            <li><a href="gallery.html">Galéria</a></li>
+            <li><a href="about.html">Výbava</a></li>
+            <li><a href="service.html">Požičovňa</a></li>
+            <li><a href="contact.html" class="active">Kontakt</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<section class="form-section">
+    <h2>Kontaktujte nas</h2>
+
+    <form id="contactForm" class="contact-form">
+
+        <div class="form-group">
+            <label>Meno</label>
+            <input type="text" id="name" placeholder="Zadaj meno">
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Zadaj email">
+        </div>
+
+        <div class="form-group">
+            <label>Sprava</label>
+            <textarea id="message" placeholder="Napis spravu"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Typ kurzu:</label>
+
+            <div class="radio-group">
+
+                <label class="radio">
+                    <input type="radio" name="course" value="basic">
+                    Zakladny
+                </label>
+
+                <label class="radio">
+                    <input type="radio" name="course" value="advanced">
+                    Pokrocily
+                </label>
+
+                <label class="radio">
+                    <input type="radio" name="course" value="other">
+                    Ine
+                </label>
+
+            </div>
+        </div>
+
+        <div class="form-group checkbox">
+            <label>
+                <input type="checkbox" id="agree">
+                Suhlasim so spracovanim udajov
+            </label>
+        </div>
+
+        <button type="submit" class="btn-submit">Odoslat</button>
+
+        <p id="error" class="error"></p>
+        <p id="success" class="success"></p>
+
+    </form>
+</section>
+
+<script src="js/form.js"></script>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 NEMO</p>
+    <p>info@nemo.sk | +421 000 000 000</p>
+</footer>
+
+</body>
+</html>

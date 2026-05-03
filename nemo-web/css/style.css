@@ -1,0 +1,553 @@
+/* ============================================================
+   NEMO - Hlavný stylesheet
+   Stránky: index, courses, trips, gallery, about, contact
+   ============================================================ */
+
+
+/* ============================================================
+   GLOBÁLNE NASTAVENIA
+   Platí pre všetky stránky
+   ============================================================ */
+
+body {
+    margin: 0;
+    font-family: Arial;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* ============================================================
+   NAVBAR
+   Navigačná lišta - zobrazuje sa na každej stránke
+   ============================================================ */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #001f3f;
+    color: white;
+    padding: 15px 30px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    border: 2px solid #ff8c00;
+    background: #ff8c00;
+}
+
+/* Aktívny odkaz - zvýrazní aktuálnu stránku */
+.nav-links a.active {
+    background: #ff8c00;
+}
+
+/* Logo */
+.logo img {
+    height: 90px;
+    width: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #ff8c00;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+
+/* ============================================================
+   FOOTER
+   Päta stránky - zobrazuje sa na každej stránke
+   ============================================================ */
+
+footer {
+    background: #001f3f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+}
+
+
+/* ============================================================
+   TLAČIDLO (btn)
+   Používa sa na viacerých stránkach
+   ============================================================ */
+
+.btn {
+    background: #ff8c00;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e67600;
+}
+
+
+/* ============================================================
+   KARTY (cards)
+   Používajú sa na stránkach: index, courses, trips, about
+   ============================================================ */
+
+.card {
+    background: #014f86;
+    color: white;
+    padding: 30px;
+    width: 30%;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: 2px solid #ff8c00;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.card a:hover {
+    background: #ff8c00;
+}
+
+.icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+}
+
+/* Sekcia s kartami - flex rozloženie vedľa seba */
+.services {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    gap: 20px;
+}
+
+
+/* ============================================================
+   STRÁNKA: index.html
+   Hero sekcia - veľký banner s obrázkom
+   ============================================================ */
+
+.hero {
+    position: relative;
+    background: url("../images/hero.jpg") no-repeat center/cover;
+    color: white;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Tmavý overlay cez hero obrázok */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 40, 80, 0.6);
+}
+
+/* Text a tlačidlo musia byť nad overlayom */
+.hero h2,
+.hero p,
+.hero .btn {
+    position: relative;
+    z-index: 1;
+}
+
+/* Náhľad galérie na úvodnej stránke */
+.gallery-preview {
+    text-align: center;
+    padding: 40px;
+}
+
+.images {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.images img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.gallery-preview a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: 2px solid #ff8c00;
+    border-radius: 6px;
+    color: #001f3f;
+    text-decoration: none;
+    transition: 0.3s;
+    margin: 15px auto;
+}
+
+.gallery-preview a:hover {
+    background: #ff8c00;
+    color: white;
+}
+
+
+/* ============================================================
+   STRÁNKA: courses.html
+   Kurzy - karty s obrázkami a sekcia výhod
+   ============================================================ */
+
+.courses-section .card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* Výhody kurzu - zelené fajky */
+.benefits p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.check {
+    color: #28a745;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+
+/* ============================================================
+   STRÁNKA: trips.html
+   Zájazdy - karty s obrázkami a tabuľka zájazdov
+   ============================================================ */
+
+.trips-section .card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* Nadpis nad tabuľkou */
+.trips-table-section h2 {
+    text-align: center;
+}
+
+/* Tabuľka detailov zájazdov (načítava sa cez AJAX) */
+#tripTable {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+    font-family: Arial, sans-serif;
+}
+
+#tripTable th {
+    background-color: #006d9e;
+    color: white;
+    padding: 12px 20px;
+    text-align: left;
+}
+
+#tripTable td {
+    padding: 10px 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+#tripTable tr:hover {
+    background-color: #f0f8ff;
+}
+
+
+/* ============================================================
+   STRÁNKA: gallery.html
+   Galéria - mriežka fotografií
+   ============================================================ */
+
+.gallery {
+    text-align: center;
+    padding: 40px;
+}
+
+.gallery-grid {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.gallery-grid img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+
+/* ============================================================
+   STRÁNKA: about.html
+   Vybava - karty s obrázkami
+   ============================================================ */
+
+.equipment .card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+
+/* ============================================================
+   STRÁNKA: contact.html
+   Kontaktný formulár
+   ============================================================ */
+
+/* Pozadie sekcie */
+.form-section {
+    padding: 40px;
+    text-align: center;
+    background-color: #e9eef2;
+    min-height: 80vh;
+}
+
+.form-section h2 {
+    font-size: 1.8rem;
+    color: #003049;
+    margin-bottom: 15px;
+}
+
+/* Formulárový box */
+.contact-form {
+    background: #145a86;
+    padding: 35px 40px;
+    max-width: 500px;
+    margin: 30px auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    color: white;
+}
+
+/* Skupina - label + input */
+.form-group {
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+.form-group label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+    color: white;
+    font-size: 14px;
+}
+
+/* Textové inputy a textarea */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+    box-sizing: border-box;
+    background: rgba(255,255,255,0.9);
+    transition: 0.2s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(255,255,255,0.5);
+}
+
+.contact-form textarea {
+    height: 110px;
+}
+
+/* Radio tlačidlá - zobrazia sa vedľa seba */
+.radio-group {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.form-group .radio {
+    display: inline-block;
+    margin-right: 15px;
+    color: white;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+/* Radio a checkbox input nemajú mať 100% šírku */
+.radio input,
+.checkbox input {
+    width: auto;
+}
+
+/* Checkbox - súhlas so spracovaním údajov */
+.checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: white;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+/* Odoslať tlačidlo */
+.btn-submit {
+    width: 100%;
+    background: #ff8c00;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background: #e67600;
+}
+
+/* Správy po odoslaní formulára */
+.error {
+    color: #ff4d4d;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.success {
+    color: #4dff88;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* ===================== */
+/* POZICOVNA */
+/* ===================== */
+.rental-section {
+    padding: 40px;
+    text-align: center;
+}
+
+.rental-section h2 {
+    color: #003049;
+}
+
+.subtitle {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* TABULKA */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+#rentalTable {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+#rentalTable th {
+    background: #006d9e;
+    color: white;
+    padding: 12px;
+}
+
+#rentalTable td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+#rentalTable tr:hover {
+    background: #f0f8ff;
+}
+
+.note {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* ===================== */
+/* SERVIS */
+/* ===================== */
+.service-section {
+    padding: 40px;
+    background: #f5f7fa;
+}
+
+.service-section h2 {
+    text-align: center;
+}
+
+.service-content {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+.service-text {
+    max-width: 400px;
+    text-align: center;
+}
+
+.service-table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+}
+
+.service-table th {
+    background: #006d9e;
+    color: white;
+    padding: 10px;
+}
+
+.service-table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.service-image img {
+    width: 250px;
+    border-radius: 10px;
+}
